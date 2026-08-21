@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Save Image as PNG",
+  "version": "1.0.0",
+  "description": "Right-click any image on a webpage and save it as a PNG file.",
+  "permissions": ["contextMenus", "downloads", "scripting", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
